@@ -2,7 +2,7 @@
 
 export default function PromoTicker() {
   const text =
-    "Todos los jueves 20 % de ahorro pagando con tarjetas Galicia Visa y Master (Aplica al precio de lista. Tope de reintegro $10.000 por mes)";
+    "HORARIOS DE ATENCION: LUNES A VIERNES DE 9 A 19 HS - SABADOS DE 9 A 13 HS";
 
   return (
     <div className="w-full bg-[#7b001c] text-white text-sm sm:text-base overflow-hidden">
