@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const ALL_IMAGES = [
-  "/images/carrusel1.jpg?v=3",
+  "/images/carrusel1.jpg?v=4",
   "/images/carrusel2.jpg?v=3",
   "/images/carrusel3.jpg?v=3",
   "/images/carrusel4.jpg?v=3", // opcional: si no existe, se remueve al vuelo
