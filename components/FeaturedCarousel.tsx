@@ -112,7 +112,7 @@ export default function FeaturedCarousel() {
       <div className="relative w-full mx-auto rounded-xl overflow-hidden shadow-lg">
         {/* Track */}
         <div
-          className="flex gap-4 md:gap-6 transition-transform duration-700 ease-in-out"
+          className="flex transition-transform duration-700 ease-in-out"
           style={{
             transform: `translateX(-${activeIndex * (100 / slidesPerView)}%)`,
           }}
@@ -120,7 +120,7 @@ export default function FeaturedCarousel() {
           {images.map((src, i) => (
             <div
               key={`${src}-${i}`}
-              className="flex-shrink-0"
+              className="flex-shrink-0 pr-4 md:pr-6"
               style={{ width: `${itemWidthPct}%` }}
             >
               {/* Aspect ratio 3:2 (1620x1080) */}
