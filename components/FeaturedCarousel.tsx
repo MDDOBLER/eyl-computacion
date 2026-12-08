@@ -120,7 +120,7 @@ export default function FeaturedCarousel() {
           {images.map((src, i) => (
             <div
               key={`${src}-${i}`}
-              className="flex-shrink-0 pr-4 md:pr-6"
+              className="flex-shrink-0 px-2 md:px-3"
               style={{ width: `${itemWidthPct}%` }}
             >
               {/* Aspect ratio 3:2 (1620x1080) */}
